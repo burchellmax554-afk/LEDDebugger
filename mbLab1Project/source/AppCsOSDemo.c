@@ -167,6 +167,10 @@ static void appTask1(void *p_arg){
     OS_ERR os_err;
     (void)p_arg;
     
+    // Announce the start of Task1
+    BIOPutStrg("Task1 has started");
+    BIOOutCRLF();
+
     while(1){
     
         DB1_TURN_OFF();                             /* Turn off debug bit while waiting */
@@ -196,6 +200,9 @@ static void appTask2(void *p_arg){
     OS_ERR os_err;
 
     (void)p_arg;
+    // Announce the start of Task2
+    BIOPutStrg("Task2 has started");
+    BIOOutCRLF();
 
     while(1) {                                  /* wait for Task 1 to signal semaphore  */
 
@@ -224,6 +231,10 @@ static void appTask3(void *p_arg){
     OS_ERR os_err;
     INT32U sw_in = 0;
     (void)p_arg;
+
+    // Announce the start of Task3
+    BIOPutStrg("Task3 has started");
+    BIOOutCRLF();
 
     while(1) {
         DB3_TURN_OFF();
