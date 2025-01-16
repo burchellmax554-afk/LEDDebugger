@@ -31,7 +31,7 @@ typedef enum {
 
 
 /********************************************************************
-* Public Function Prototypes 
+* Public Function Prototypes
 ********************************************************************/
 /********************************************************************
 * BIOOpen() - Initialization routine for BasicIO()
@@ -142,3 +142,4 @@ void BIOOutHexWord(INT32U bin);
 INT8U BIOHexStrgtoWord(INT8C *const strg,INT32U *bin);
 /*******************************************************************/
 #endif
+
